@@ -1,3 +1,22 @@
+**v3.0.0**
+
+- Added permissions management for Contacts and Calendar to Android & iOS
+- Added permissions management for Reminders to iOS
+- Enable registration of listeners to be notified of location and Bluetooth state changes on Android and iOS
+- Replace string literals returned with constants
+
+## Backward-incompatibility with v2
+
+In order to make cross-platform use of the shared plugin functions easier, some **backwardly-incompatible changes** have been made to existing API functions.
+
+To avoid breaking existing code which uses the old API syntax, you can continue to use the v2 API by specifying the plugin version when adding it: `cordova.plugins.diagnostic@2`
+
+v3 contains the following backwardly-incompatible changes:
+
+iOS:
+
+- `requestCameraAuthorization()` and `requestMicrophoneAuthorization()`: success callback is now passed a {string} referencing the `permissionStatus` constants instead of a {boolean}
+
 **v2.3.16**
 
 - Update Android variant of camera authorization methods to request CAMERA permission in addition to READ_EXTERNAL_STORAGE. This is due to permission changes in cordova-plugin-camera@2.2.0.
