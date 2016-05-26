@@ -5,7 +5,7 @@
 - Enable registration of listeners to be notified of location and Bluetooth state changes on Android and iOS
 - Replace string literals returned with constants
 
-## Backward-incompatibility with v2
+*Backward-incompatibility with v2*
 
 In order to make cross-platform use of the shared plugin functions easier, some **backwardly-incompatible changes** have been made to existing API functions.
 
