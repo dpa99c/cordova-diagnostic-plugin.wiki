@@ -37,5 +37,22 @@
 
 - Ensure plugin methods return boolean true/false (not integer 0/1). Fixes #28.
 
+**v2.3.0**
+
+This version updates the plugin to support Android 6 (API 23) [runtime permissions](http://developer.android.com/training/permissions/requesting.html).
+
+In order to do this it must depend on libraries only present in API 23+, so you __must build using Android SDK Platform v23 or above__. To do this you must have [Cordova Android platform](https://github.com/apache/cordova-android)@5.0.0 or above installed in your project. You can check the currently installed platform versions with the following command:
+
+    cordova platform ls
+
+Currently the default version installed (if not specified) is cordova-android@4 which uses API 22, so you need to explicitly specify the version when adding the platform:
+
+    cordova platform add android@5.0.0
+
+__Note:__ Attempting to build with API 22 or below will result in a build error.
 
 
+You __must__ also make sure your build environment has the following Android libraries installed. In a local build environment, you'd install these via the Android SDK Manager:
+
+ -  Android Support Library - Rev. 23 or above
+ -  Android Support Repository - Rev. 23 or above
