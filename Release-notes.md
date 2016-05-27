@@ -1,3 +1,11 @@
+**v3.0.2**
+
+- Updated plugin and documentation to explicitly support only Windows 10 Mobile (and not Windows Phone 8.x)
+
+**v3.0.1**
+
+- Fixed Android issues for apps not using Bluetooth state listening
+
 **v3.0.0**
 
 - Added permissions management for Contacts and Calendar to Android & iOS
