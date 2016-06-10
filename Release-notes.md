@@ -1,3 +1,7 @@
+**v3.0.3**
+
+- Fix for [#80](https://github.com/dpa99c/cordova-diagnostic-plugin/issues/80), where change in Location Mode on Android would cause exception if plugin has not been initialised by a call from JS.
+
 **v3.0.2**
 
 - Updated plugin and documentation to explicitly support only Windows 10 Mobile (and not Windows Phone 8.x)
