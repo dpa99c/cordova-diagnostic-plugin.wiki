@@ -1,1 +1,1 @@
-Welcome to the cordova-diagnostic-plugin wiki!
+See the [release notes](https://github.com/dpa99c/cordova-diagnostic-plugin/wiki/Release-notes)
